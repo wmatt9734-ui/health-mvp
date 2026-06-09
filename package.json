@@ -1,0 +1,17 @@
+{
+  "name": "health-mvp",
+  "version": "1.0.0",
+  "description": "全身心健康管理系统 H5 MVP",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "build": "cd client && npm install && npm run build",
+    "postinstall": "test -d client && cd client && npm install || true"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "uuid": "^10.0.0"
+  }
+}
